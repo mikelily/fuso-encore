@@ -18,6 +18,20 @@
 
 <br clear="all">
 
+## 想請你留一票給最後坐下來的那個人
+
+<a href="https://fusoaicampaign.com.tw/#section-vote"><img align="right" width="155" src="art/vote.svg" alt="作品卡範例，認明月亮、紅袍大將和戲班車。圖中票數與已投票狀態為截圖當下的示例。"></a>
+
+**[到投票專區聽歌、投票 ↗](https://fusoaicampaign.com.tw/#section-vote)**　·　[找不到作品？看圖解](notes/vote.md)
+
+1. 展開作品清單，用瀏覽器「在頁面中尋找」輸入 **一箱英雄**，認明 **蒼月喵**。
+2. 先用自己的 Facebook 帳號登入活動網站，再按封面上的播放鍵。聽到「孩子坐在爸爸肩上」，就已經過半了。
+3. 如果喜歡《一箱英雄，請輕放》，請按 **立即投票**，依畫面確認。謝謝你替他留了個位子。🌙
+
+投票至 **2027 年 1 月 12 日 23:59**（臺灣時間）。圖中票數和「今日已投票」是截圖當下的示例，實際狀態請以活動頁為準。
+
+<br clear="all">
+
 **[跟著 MV 看製作過程](notes/watch.md)**　先看袖口的一圈線，再聽掌聲在哪裡停下。文內可按時間找到各段的歌詞、選曲與分鏡紀錄。
 
 [從五個故事到 A4](notes/music.md)　／　[看實際生成指令](notes/prompts.md)　／　[角色與修改前後](notes/visual.md)　／　[四十鏡時間表](notes/shots.md)
